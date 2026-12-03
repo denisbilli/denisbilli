@@ -94,7 +94,7 @@ The goal is to represent video sequences through a single compact vector that fu
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/denisbilli/Asteroids"><img src="assets/asteroids.svg" alt="Asteroids" width="100%"></a><br><b><a href="https://github.com/denisbilli/Asteroids">Asteroids</a></b><br><sub>A C++ implementation of the classic arcade game, developed as an exploration of game loops, rendering and basic engine structure.</sub></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><b><a href="https://github.com/denisbilli/scribit-pdf-engine">scribit-pdf-engine</a></b><br><sub>A thin HTTP wrapper around PyMuPDF that reads a PDF's text and layout and applies text edits. Used by Scribit.ai to translate PDFs keeping their layout.</sub></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
